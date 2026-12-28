@@ -1,0 +1,101 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #2b2b2b;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex; /* центрирование на странице*/
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+
+.grid {
+    display: grid;
+    grid-template-rows: 90px 1fr 90px;/*3 строки*/
+    gap: 12px;/*промежутки между строк*/
+    width: 100%;
+    max-width: 900px;
+    height: 600px;
+    background-color: #333333;
+    padding: 20px;
+}
+
+header, main, footer, nav, section, aside, article {
+    border-radius: 8px;
+    font-size: 22px;
+    display: grid; 
+    place-items: center;
+}
+
+
+.header-dark,
+.footer-black {
+    background-color: #666666;
+    width: 100%;
+}
+
+
+.main-black {
+    background-color: #3a3a3a;
+    display: grid;
+    grid-template-columns: 1fr 1.5fr 1fr;
+    gap: 12px;
+    padding: 12px;
+    place-items: stretch;/*переопределяет центрирование из общего правила чтобы nav, section, aside заполняли ячейки*/
+}
+
+.main-black nav,
+.main-black aside {
+    background-color: #666666;
+    display: grid;
+    justify-items: center;
+    align-items: start;
+    padding-top: 20px;
+}
+
+
+.section-black {
+    background-color: #666666;
+    padding: 15px;
+    display: grid;
+    grid-template-rows: auto 1fr;/* строка-заголовок и остаток */
+    gap: 12px;
+    place-items: stretch;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 22px;
+    width: 100%;
+}
+
+
+.gr {
+    display: grid;
+    grid-template-rows: 55px 1fr 55px;/* header | article | footer */
+    gap: 12px;
+    width: 100%;
+    place-items: stretch;
+}
+
+.header-light,
+.footer-light {
+    background-color: #999999;
+    width: 100%;
+    display: grid;
+    place-items: center;
+}
+
+.article-light {
+    background-color: #999999;
+    width: 100%;
+    display: grid;
+    place-items: center;
+}
